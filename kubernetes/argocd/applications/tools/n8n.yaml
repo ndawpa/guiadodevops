@@ -27,6 +27,9 @@ spec:
               secretName: "n8n-tls"
 
         main:
+          persistence:
+            enabled: true
+            type: dynamic
           extraEnv:
             N8N_HOST:
               value: "n8n.guiadodevops.com"
