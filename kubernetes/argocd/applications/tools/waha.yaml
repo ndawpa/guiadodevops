@@ -1,0 +1,23 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: waha
+  namespace: argocd
+spec:
+  project: tools
+  source:
+    repoURL: https://github.com/ndawpa/guiadodevops.git
+    targetRevision: HEAD
+    path: kubernetes/helm/waha-0.1.0/waha
+    helm:
+      values: |-
+        host: waha.guiadodevops.com
+        persistence:
+          storageClass: oci-bv
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: operational
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true

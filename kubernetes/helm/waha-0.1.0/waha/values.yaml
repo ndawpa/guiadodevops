@@ -1,0 +1,6 @@
+host: waha.guiadodevops.com
+image:
+  repository: devlikeapro/waha
+persistence:
+  storageClass: oci-bv
+  size: 50Gi

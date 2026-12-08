@@ -1,0 +1,6 @@
+apiVersion: v2
+name: waha
+description: WhatsApp HTTP API
+type: application
+version: 0.1.0
+appVersion: "2026.11.1"
