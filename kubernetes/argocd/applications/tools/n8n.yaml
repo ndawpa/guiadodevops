@@ -26,12 +26,19 @@ spec:
                 - "n8n.guiadodevops.com"
               secretName: "n8n-tls"
 
-        # main:
+        main:
+          extraEnv:
+            N8N_HOST:
+              value: "n8n.guiadodevops.com"
+            N8N_PROTOCOL:
+              value: "https"
+            N8N_EDITOR_BASE_URL:
+              value: "https://n8n.guiadodevops.com"
+            WEBHOOK_URL:
+              value: "https://n8n.guiadodevops.com/"
+            N8N_PROXY_HOPS:
+              value: "1"
         #   config:
-        #     n8n:
-        #       host: "n8n.guiadodevops.com"
-        #       port: 80
-        #       protocol: "https"
         #     queue:
         #       bull:
         #         redis:
