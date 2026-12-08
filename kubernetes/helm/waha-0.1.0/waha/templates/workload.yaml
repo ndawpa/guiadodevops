@@ -33,13 +33,15 @@ spec:
         kubernetes.io/arch: amd64
       containers:
         - name: waha
-          image: {{ printf "%s:noweb-%s" .Values.image.repository .Chart.AppVersion | quote }}
+          image: {{ printf "%s:gows-%s" .Values.image.repository .Chart.AppVersion | quote }}
           ports:
             - name: http
               containerPort: 3000
           env:
             - name: WHATSAPP_DEFAULT_ENGINE
-              value: NOWEB
+              value: GOWS
+            - name: WHATSAPP_HOOK_EVENTS
+              value: message
             - name: WAHA_BASE_URL
               value: {{ printf "https://%s" .Values.host | quote }}
             - name: WAHA_PRINT_QR
