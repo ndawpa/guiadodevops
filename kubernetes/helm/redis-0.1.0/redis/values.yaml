@@ -1,0 +1,3 @@
+persistence:
+  storageClass: oci-bv
+  size: 50Gi

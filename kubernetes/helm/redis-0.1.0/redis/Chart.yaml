@@ -1,0 +1,6 @@
+apiVersion: v2
+name: redis
+description: Redis with persistent storage and credentials from Vault
+type: application
+version: 0.1.0
+appVersion: "7.4.12"
